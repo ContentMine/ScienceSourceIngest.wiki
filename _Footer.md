@@ -1,1 +1,1 @@
-Copyright Content Mine Ltd
+Copyright 2018, Content Mine Ltd
